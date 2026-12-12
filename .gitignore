@@ -1,3 +1,7 @@
-﻿__pycache__/
-*.pyc
-.env
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+resume_report.txt
+.DS_Store
